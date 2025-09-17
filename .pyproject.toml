@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ttskit"
+version = "1.0.0"
+description = "CLI toolkit for converting text to audio."
+authors = [
+    { name = "Skye", email = "swskye17@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.7"
+license = { text = "GNU GPL v3" }
+keywords = ["tts", "text to speech"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Topic :: Utilities",
+    "License :: OSI Approved :: GNU GPL v3 License",
+    "Operating System :: OS Independent"
+]
+
+[project.scripts]
+ttskit = "ttskit:main"
+ttskit = "ttskit:main"
